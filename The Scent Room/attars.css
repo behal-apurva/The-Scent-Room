@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #120e0a;
+    color: #f5ead6;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    min-height: 85px;
+    padding: 18px 6%;
+    background: #120e0a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #806536;
+}
+
+.attar-logo {
+    color: #d9b875;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #f5ead6;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d9b875;
+}
+
+.login-btn,
+.cart-btn {
+    padding: 10px 17px;
+    border: 1px solid #c6a15b;
+}
+
+.cart-btn {
+    background: #51351d;
+}
+
+.attar-hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 10, 5, 0.96),
+            rgba(15, 10, 5, 0.72),
+            rgba(15, 10, 5, 0.2)
+        ),
+        url("https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.attar-hero-content {
+    max-width: 620px;
+}
+
+.hero-label {
+    color: #d9b875;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.attar-hero h1 {
+    color: #e8cc91;
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.attar-hero p {
+    color: #e1d2bd;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.attar-shop-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #c6a15b;
+    color: #160f08;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.attar-shop-btn:hover {
+    background: #e8cc91;
+    transform: translateY(-3px);
+}
+
+.attar-intro {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.attar-intro span {
+    color: #c6a15b;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.attar-intro h2 {
+    color: #e8cc91;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.attar-intro p {
+    color: #c9bba6;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+.attar-offer {
+    margin: 10px 7% 65px;
+    padding: 30px 35px;
+
+    background: linear-gradient(
+        120deg,
+        #493019,
+        #21160d
+    );
+
+    border: 1px solid #a8874e;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.attar-offer span {
+    color: #d9b875;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.attar-offer h2 {
+    color: #e8cc91;
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.attar-offer p {
+    color: #e1d2bd;
+}
+
+.attar-discount {
+    background: #c6a15b;
+    color: #160f08;
+    padding: 14px 22px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.attar-products {
+    padding: 30px 6% 85px;
+}
+
+.attar-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.attar-heading span {
+    color: #c6a15b;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.attar-heading h2 {
+    color: #e8cc91;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.attar-heading p {
+    color: #c9bba6;
+}
+
+.attar-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.attar-card {
+    position: relative;
+    background: #211810;
+    border: 1px solid #59452c;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.attar-card:hover {
+    transform: translateY(-7px);
+    border-color: #c6a15b;
+    box-shadow: 0 10px 25px rgba(198, 161, 91, 0.15);
+}
+
+.attar-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #302217;
+}
+
+.attar-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    transition: 0.4s;
+}
+
+.attar-card:hover .attar-image img {
+    transform: scale(1.05);
+}
+
+.attar-info {
+    padding: 20px 16px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.attar-category {
+    color: #c6a15b;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.attar-info h3 {
+    color: #e8cc91;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.attar-info p {
+    color: #c9bba6;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.attar-price {
+    margin-top: 18px;
+    margin-bottom: 15px;
+    color: #e8cc91;
+    font-size: 17px;
+}
+
+.attar-price del {
+    color: #968673;
+    font-size: 13px;
+    margin-right: 8px;
+}
+
+.attar-price strong {
+    color: #e8cc91;
+}
+
+.attar-cart-btn {
+    display: block;
+    text-align: center;
+
+    margin-top: auto;
+    padding: 13px 8px;
+
+    background: #c6a15b;
+    color: #160f08;
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.attar-cart-btn:hover {
+    background: #e8cc91;
+}
+
+.attar-badge {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 2;
+
+    background: #69421f;
+    color: white;
+
+    padding: 8px 11px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.attar-footer {
+    background: #090704;
+    padding: 40px 7%;
+    text-align: center;
+    border-top: 1px solid #59452c;
+}
+
+.attar-footer h2 {
+    color: #d9b875;
+    margin-bottom: 12px;
+}
+
+.attar-footer p {
+    color: #c0ae91;
+    font-size: 14px;
+    margin: 8px;
+}
+
+.copyright {
+    margin-top: 22px;
+}
+
+@media (max-width: 1000px) {
+
+    .attar-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .attar-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .attar-hero {
+        min-height: 430px;
+        padding: 50px 7%;
+    }
+
+    .attar-hero h1 {
+        font-size: 39px;
+    }
+
+    .attar-offer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .attar-heading h2 {
+        font-size: 28px;
+    }
+
+    .attar-image {
+        height: 300px;
+    }
+
+}

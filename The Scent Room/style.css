@@ -1,0 +1,723 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #100E0D;
+    color: #F5EFE5;
+}
+
+header {
+    background-color: #080706;
+    border-bottom: 1px solid #80633C;
+
+    padding: 22px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: #C6A15B;
+    font-size: 25px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo p {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 7px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #E8DCC8;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    padding: 11px 15px;
+
+    border: 1px solid transparent;
+    border-radius: 4px;
+
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #E5C98B;
+    border-color: #C6A15B;
+    background-color: #211B16;
+    transform: translateY(-2px);
+}
+
+nav .login-btn {
+    background-color: #C6A15B;
+    color: #100E0D;
+    border: 1px solid #C6A15B;
+}
+
+nav .login-btn:hover {
+    background-color: transparent;
+    color: #E5C98B;
+}
+
+nav .cart-btn {
+    background-color: #421C25;
+    color: #F5EFE5;
+    border: 1px solid #C6A15B;
+}
+
+nav .cart-btn:hover {
+    background-color: #C6A15B;
+    color: #100E0D;
+}
+
+nav .offer-link {
+    color: #E5C98B;
+    border: 1px solid #80633C;
+}
+
+.hero {
+    min-height: 600px;
+
+    background:
+        linear-gradient(
+            rgba(8, 6, 5, 0.55),
+            rgba(8, 6, 5, 0.65)
+        ),
+        url("https://kocamedia.com/assets/generated/case-nische.jpg")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-heading {
+    color: #D2AF70;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: 68px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-content > p:not(.small-heading) {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.gold-button {
+    display: inline-block;
+
+    background-color: #C6A15B;
+    color: #100E0D;
+
+    padding: 16px 30px;
+
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    transition: 0.3s;
+}
+
+.gold-button:hover {
+    background-color: #E5C98B;
+    transform: translateY(-3px);
+}
+
+.introduction {
+    text-align: center;
+
+    padding: 90px 20%;
+
+    background-color: #1C1715;
+}
+
+.introduction h2 {
+    color: #E5C98B;
+    font-size: 42px;
+    margin-bottom: 22px;
+}
+
+.introduction > p:last-child {
+    line-height: 1.9;
+    color: #C5B9A8;
+}
+
+.offers {
+    background-color: #421C25;
+
+    padding: 85px 7%;
+
+    text-align: center;
+}
+
+.offer-heading {
+    margin-bottom: 45px;
+}
+
+.offer-heading h2 {
+    font-size: 42px;
+    color: #F5EFE5;
+    margin-bottom: 18px;
+}
+
+.offer-heading > p:last-child {
+    color: #D9C8B8;
+    line-height: 1.8;
+}
+
+.offer-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.offer-card {
+    flex: 1;
+
+    background-color: #1C1715;
+
+    border: 1px solid #A88750;
+
+    padding: 40px 25px;
+
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.discount {
+    display: inline-block;
+
+    background-color: #C6A15B;
+    color: #100E0D;
+
+    padding: 9px 18px;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 28px;
+}
+
+.offer-card > p:not(.offer-note) {
+    color: #D2AF70;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.offer-card h3 {
+    color: #F5EFE5;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.offer-card > p:nth-of-type(2) {
+    color: #C5B9A8;
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: 0;
+    margin-bottom: 25px;
+}
+
+.offer-card a {
+    color: #E5C98B;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    border-bottom: 1px solid #C6A15B;
+    padding-bottom: 7px;
+}
+
+.offer-card a:hover {
+    color: white;
+}
+
+.featured-offer {
+    background-color: #2B1B1B;
+    border: 2px solid #D2AF70;
+}
+
+.offer-note {
+    color: #D9C8B8;
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+.collections {
+    padding: 85px 7%;
+    background-color: #100E0D;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    color: #E5C98B;
+}
+
+.collection-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.collection-card {
+    min-height: 440px;
+    flex: 1;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 30px;
+
+    background-size: cover;
+    background-position: center;
+
+    border: 1px solid #80633C;
+
+    transition: 0.4s;
+}
+
+.collection-card:hover {
+    transform: translateY(-8px);
+}
+
+.men-card {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.12)
+        ),
+        url("https://images.unsplash.com/photo-1728842949087-f47531ac0be7?auto=format&fit=crop&w=1200&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.women-card {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.15)
+        ),
+        url("https://images.pexels.com/photos/28720745/pexels-photo-28720745.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.attar-card {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.08)
+        ),
+        url("https://cdn.pixabay.com/photo/2017/03/08/13/26/attar-2126745_1280.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.collection-info p {
+    color: #E5C98B;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.collection-info h2 {
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+.collection-info a {
+    color: #E5C98B;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    border-bottom: 1px solid #E5C98B;
+    padding-bottom: 7px;
+}
+
+.featured {
+    min-height: 400px;
+
+    background-color: #211817;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 70px 15%;
+}
+
+.featured-content h2 {
+    color: #E5C98B;
+    font-size: 43px;
+    margin-bottom: 22px;
+}
+
+.featured-content > p:not(.small-heading) {
+    color: #C5B9A8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.why-us {
+    background-color: #1C1715;
+
+    padding: 85px 8%;
+
+    text-align: center;
+}
+
+.why-us h2 {
+    color: #E5C98B;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.features {
+    display: flex;
+    gap: 30px;
+}
+
+.feature-box {
+    flex: 1;
+
+    padding: 35px 25px;
+
+    background-color: #28201C;
+
+    border: 1px solid #80633C;
+}
+
+.feature-box h3 {
+    color: #E5C98B;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+.feature-box p {
+    line-height: 1.8;
+    color: #C5B9A8;
+}
+
+
+.brand-story {
+    background-color: #100E0D;
+
+    padding: 100px 15%;
+
+    text-align: center;
+}
+
+.story-content h2 {
+    color: #E5C98B;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.story-content > p:not(.small-heading) {
+    color: #C5B9A8;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.story-button {
+    color: #E5C98B;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    border-bottom: 1px solid #C6A15B;
+    padding-bottom: 7px;
+}
+
+.newsletter {
+    background-color: #421C25;
+
+    text-align: center;
+
+    padding: 80px 10%;
+}
+
+.newsletter h2 {
+    color: #F5EFE5;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.newsletter > p:not(.small-heading):not(.newsletter-note) {
+    color: #D9C8B8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.newsletter-box {
+    display: flex;
+    justify-content: center;
+    max-width: 550px;
+    margin: auto;
+}
+
+.newsletter-box input {
+    flex: 1;
+    padding: 15px;
+
+    border: 1px solid #C6A15B;
+    outline: none;
+
+    background-color: #F5EFE5;
+    font-size: 13px;
+}
+
+.newsletter-box button {
+    padding: 15px 22px;
+
+    border: 1px solid #C6A15B;
+
+    background-color: #C6A15B;
+    color: #100E0D;
+
+    font-size: 11px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+}
+
+.newsletter-box button:hover {
+    background-color: #E5C98B;
+}
+
+.newsletter-note {
+    color: #D9C8B8;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+footer {
+    background-color: #080706;
+    color: #eee3d0;
+
+    padding: 60px 8% 20px;
+
+    border-top: 1px solid #80633C;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+    color: #C6A15B;
+    font-size: 23px;
+    letter-spacing: 3px;
+}
+
+.footer-logo p {
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+footer h3 {
+    color: #D2AF70;
+    margin-bottom: 18px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #eee3d0;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #E5C98B;
+}
+
+.footer-contact p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    border-top: 1px solid #51483A;
+
+    padding-top: 22px;
+
+    text-align: center;
+    font-size: 12px;
+
+    color: #B9AA97;
+}
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .collection-container {
+        flex-wrap: wrap;
+    }
+
+    .collection-card {
+        flex-basis: 45%;
+    }
+
+    .offer-container {
+        flex-wrap: wrap;
+    }
+
+    .offer-card {
+        min-width: 250px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 22px 4%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 7px;
+    }
+
+    nav a {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .introduction {
+        padding: 65px 8%;
+    }
+
+    .introduction h2 {
+        font-size: 32px;
+    }
+
+    .offer-heading h2,
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .offer-container {
+        flex-direction: column;
+    }
+
+    .collection-container {
+        flex-direction: column;
+    }
+
+    .collection-card {
+        min-height: 380px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .featured-content h2,
+    .story-content h2 {
+        font-size: 30px;
+    }
+
+    .brand-story {
+        padding: 70px 8%;
+    }
+
+    .newsletter h2 {
+        font-size: 30px;
+    }
+
+    .newsletter-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}

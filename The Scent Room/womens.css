@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #140d10;
+    color: #f8eee9;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    min-height: 85px;
+    padding: 18px 6%;
+    background: #140d10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #79505b;
+}
+
+.women-logo {
+    color: #e8c5b9;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #f8eee9;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #e6b6b9;
+}
+
+.login-btn,
+.cart-btn {
+    padding: 10px 17px;
+    border: 1px solid #c89b87;
+}
+
+.cart-btn {
+    background: #642e3d;
+}
+
+.women-hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(25, 10, 17, 0.92),
+            rgba(25, 10, 17, 0.65),
+            rgba(25, 10, 17, 0.15)
+        ),
+        url("https://images.unsplash.com/photo-1595425959632-34f2822322ce?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.women-hero-content {
+    max-width: 600px;
+}
+
+.hero-label {
+    color: #e8b9b9;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.women-hero h1 {
+    color: #f1d2c5;
+    font-size: 60px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.women-hero p {
+    color: #f0ded8;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.women-shop-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #d4a88e;
+    color: #251317;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.women-shop-btn:hover {
+    background: #f0d0bd;
+    transform: translateY(-3px);
+}
+
+.women-intro {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.women-intro span {
+    color: #d4a88e;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.women-intro h2 {
+    color: #e8c5b9;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.women-intro p {
+    color: #d6c4bd;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+.women-offer {
+    margin: 10px 7% 65px;
+    padding: 30px 35px;
+
+    background: linear-gradient(
+        120deg,
+        #642e3d,
+        #29151c
+    );
+
+    border: 1px solid #b68b78;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.women-offer span {
+    color: #e9c3b6;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.women-offer h2 {
+    color: #f2d6c9;
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.women-offer p {
+    color: #f1e2dc;
+}
+
+.offer-discount {
+    background: #d4a88e;
+    color: #29151c;
+    padding: 14px 22px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.women-products {
+    padding: 30px 6% 85px;
+}
+
+.women-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.women-heading span {
+    color: #d4a88e;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.women-heading h2 {
+    color: #e8c5b9;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.women-heading p {
+    color: #d6c4bd;
+}
+
+.women-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.women-card {
+    position: relative;
+    background: #211519;
+    border: 1px solid #593843;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.women-card:hover {
+    transform: translateY(-7px);
+    border-color: #d4a88e;
+    box-shadow: 0 10px 25px rgba(212, 168, 142, 0.15);
+}
+
+.women-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #f1e3df;
+}
+
+.women-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    transition: 0.4s;
+}
+
+.women-card:hover .women-image img {
+    transform: scale(1.05);
+}
+
+.women-info {
+    padding: 20px 16px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.women-category {
+    color: #d4a88e;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.women-info h3 {
+    color: #e8c5b9;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.women-info p {
+    color: #d6c4bd;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.women-price {
+    margin-top: 18px;
+    margin-bottom: 15px;
+    color: #f0cdbd;
+    font-size: 17px;
+}
+
+.women-price del {
+    color: #a99591;
+    font-size: 13px;
+    margin-right: 8px;
+}
+
+.women-price strong {
+    color: #f0cdbd;
+}
+
+.women-cart-btn {
+    display: block;
+    text-align: center;
+
+    margin-top: auto;
+    padding: 13px 8px;
+
+    background: #d4a88e;
+    color: #29151c;
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.women-cart-btn:hover {
+    background: #f0d0bd;
+}
+
+.women-badge {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 2;
+
+    background: #783747;
+    color: white;
+
+    padding: 8px 11px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.women-footer {
+    background: #0c080a;
+    padding: 40px 7%;
+    text-align: center;
+    border-top: 1px solid #593843;
+}
+
+.women-footer h2 {
+    color: #e8c5b9;
+    margin-bottom: 12px;
+}
+
+.women-footer p {
+    color: #c7aaa3;
+    font-size: 14px;
+    margin: 8px;
+}
+
+.women-copyright {
+    margin-top: 22px;
+}
+
+@media (max-width: 1000px) {
+
+    .women-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .women-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .women-hero {
+        min-height: 430px;
+        padding: 50px 7%;
+    }
+
+    .women-hero h1 {
+        font-size: 40px;
+    }
+
+    .women-offer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .women-heading h2 {
+        font-size: 28px;
+    }
+
+    .women-image {
+        height: 300px;
+    }
+
+}

@@ -1,0 +1,371 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #100e0d;
+    color: #f5efe5;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    min-height: 85px;
+    padding: 18px 6%;
+    background: #100e0d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #66502e;
+}
+
+.logo {
+    color: #d6b56e;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #f5efe5;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d6b56e;
+}
+
+.login-btn,
+.cart-btn {
+    padding: 10px 17px;
+    border: 1px solid #c6a15b;
+}
+
+.cart-btn {
+    background: #421c25;
+}
+
+.men-hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 8, 7, 0.95),
+            rgba(10, 8, 7, 0.70),
+            rgba(10, 8, 7, 0.15)
+        ),
+        url("https://images.unsplash.com/photo-1728842949087-f47531ac0be7?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.small-heading {
+    color: #d6b56e;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero-content h1 {
+    color: #e5c98b;
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    color: #e0d8cc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.shop-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #c6a15b;
+    color: #100e0d;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background: #f0d69c;
+}
+
+.intro {
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.intro h2 {
+    color: #d6b56e;
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.intro p {
+    color: #c8bfb2;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+.offer {
+    margin: 10px 7% 60px;
+    padding: 28px 35px;
+    background: linear-gradient(120deg, #421c25, #1c1715);
+    border: 1px solid #a88445;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.offer h2 {
+    color: #e5c98b;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.offer p {
+    color: #f5efe5;
+}
+
+.offer span {
+    background: #c6a15b;
+    color: #100e0d;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+.products {
+    padding: 30px 6% 85px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #c6a15b;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.section-heading h2 {
+    color: #e5c98b;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #c8bfb2;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.product-card {
+    position: relative;
+    background: #1c1715;
+    border: 1px solid #493b2b;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    border-color: #c6a15b;
+    box-shadow: 0 10px 25px rgba(198, 161, 91, 0.15);
+}
+
+.product-image {
+    width: 100%;
+    height: 270px;
+    overflow: hidden;
+    background: #171310;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.category {
+    color: #b99b65;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.product-info h3 {
+    color: #e5c98b;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.product-info p {
+    color: #c8bfb2;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.price {
+    margin-top: 18px;
+    margin-bottom: 15px;
+    color: #e5c98b;
+    font-size: 17px;
+}
+
+.price del {
+    color: #93877a;
+    font-size: 13px;
+    margin-right: 8px;
+}
+
+.price strong {
+    color: #e5c98b;
+}
+
+.cart-button {
+    display: block;
+    text-align: center;
+    margin-top: auto;
+    padding: 13px 8px;
+    background: #c6a15b;
+    color: #100e0d;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.cart-button:hover {
+    background: #f0d69c;
+}
+
+.badge {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 2;
+    background: #671f2d;
+    color: white;
+    padding: 8px 11px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+footer {
+    background: #080706;
+    padding: 40px 7%;
+    text-align: center;
+    border-top: 1px solid #493b2b;
+}
+
+footer h2 {
+    color: #d6b56e;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #b9a98f;
+    font-size: 14px;
+    margin: 8px;
+}
+
+.copyright {
+    margin-top: 22px;
+}
+
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .men-hero {
+        min-height: 430px;
+        padding: 50px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .offer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .product-image {
+        height: 320px;
+    }
+}
