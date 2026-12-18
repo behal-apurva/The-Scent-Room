@@ -1,8 +1,6 @@
-# The-Scent-Room
+# The Scent Room – Luxury Perfume Website
 A luxury perfume website developed using HTML and CSS, featuring men's perfumes, women's perfumes, attars, product collections, contact, login, and cart pages with an elegant dark-themed design.
 
-
-# The Scent Room – Luxury Perfume Website
 
 ## About the Project
 The Scent Room is a luxury perfume shopping website developed using HTML and CSS. It provides an elegant platform for exploring different collections of perfumes and traditional attars. The website features a dark luxury theme with golden accents, attractive product images, and user-friendly navigation.
